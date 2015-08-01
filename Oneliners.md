@@ -105,10 +105,11 @@ Jshon, jsawk, underscore, awk, sed or even coreutils. It's personal preference.
 Canadian ISP TekSavvy bandwidth usage.
 
 ```bash
-$(curl -sLH 'TekSavvy-APIKey: ###_YOUR_API_KEY_###' 'https://api.teksavvy.com/web/Usage/UsageSummaryRecords' | jq '.value[-1:][].OnPeakDownload')/300GB (+$(curl -sLH 'TekSavvy-APIKey: ###_YOUR_API_KEY_###' 'https://api.teksavvy.com/web/Usage/UsageRecords?$skip=56' | jq '.value[-1:][].OnPeakDownload')GB)
+echo "$(curl -sLH 'TekSavvy-APIKey: ###_YOUR_API_KEY_###' 'https://api.teksavvy.com/web/Usage/UsageSummaryRecords' | jq '.value[-1:][].OnPeakDownload')/300GB (+$(curl -sLH 'TekSavvy-APIKey: ###_YOUR_API_KEY_###' 'https://api.teksavvy.com/web/Usage/UsageRecords?$skip=56' | jq '.value[-1:][].OnPeakDownload')GB)"
 ```
 
 If you did not know, TekSavvy has a customer API available with a portal 
 account. Register for your portal account at https://myaccount.teksavvy.com/.  
 Once you have one, create an API key `My Account > API Key Management`. The 
-above code will display your current month's bandwidth used.
+above code will display your current month's bandwidth used and how much you 
+used yesterday.

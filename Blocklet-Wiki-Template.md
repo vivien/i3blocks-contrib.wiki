@@ -12,7 +12,7 @@ feel free to become a maintainer if you feel familiar enough with the code.
 Delete this italic text when posting.*  
 Maintainers: @jpleau, @Nycroth, @Zopieux
 
-*Screenshot(s) (Cropped) One per line, minimum of one. Delete this italic text 
+*Screenshot(s) (Cropped), minimum of one. Delete this italic text 
 when posting.*  
 [![Screenshot](https://i.imgur.com/Ytxua6Z.png)](https://i.imgur.com/Ytxua6Z.png)
 [![Screenshot](https://i.imgur.com/tWYjhOl.png)](https://i.imgur.com/tWYjhOl.png)
@@ -99,7 +99,7 @@ italic text when posting.*
 Maintainers: orphaned
 Last Update: 2015-06-19
 
-*Screenshot(s) (Cropped) if any. Delete this italic text when 
+*Screenshot(s) (Cropped), if any. Delete this italic text when 
 posting.*
 
 ```diff

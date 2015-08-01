@@ -1,5 +1,3 @@
-# Community Contributed Blocklets
-
 This repository contains a set of scripts (a.k.a. *blocklets*) for 
 [i3blocks](https://github.com/vivien/i3blocks), contributed by the community.
 
@@ -12,7 +10,7 @@ Each release of this repository will be guaranteed to work against a given
 contrib | core
 ------- | ----
 1.4     | 1.4
-------- | ----
+---     | --- 
 master  | master
 
 To start, please review the project [[FAQ]]. Next, read the [[Installation]] 
