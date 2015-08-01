@@ -1,11 +1,10 @@
-  All blocklets are licenced individually. Consult the LICENCE.md
-contained within each blocklet's directory for the licencing under which
-the contained blocklet code is published. All blocklets without a
-LICENCE.md in their directory, and all code within the parent of this
-repository are published under the GNU General Public License.
+All blocklets are licenced individually. Consult the `LICENCE.md` contained 
+within each blocklet's directory for the licencing under which the contained 
+blocklet code is published. All blocklets without a `LICENCE.md` in their 
+directory, and all code within the parent of this repository are published 
+under the GNU General Public License.
 
----
-
+```
                     GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
 
@@ -680,3 +679,4 @@ may consider it more useful to permit linking proprietary applications with
 the library.  If this is what you want to do, use the GNU Lesser General
 Public License instead of this License.  But first, please read
 <http://www.gnu.org/philosophy/why-not-lgpl.html>.
+```
