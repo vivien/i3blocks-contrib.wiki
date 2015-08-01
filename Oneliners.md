@@ -1,13 +1,13 @@
 # Table of Contents
 
-* [[Boot Time]]
-* [[Daemon Status]]
-* [[Disk Capacity]]
-* [[External IP]]
-* [[Focused Window]]
-* [[Load Averages]]
-* [[Reddit Karma]
-* [[TekSavvy Bandwidth]]
+* [[Boot Time|Oneliners#boot-time]]
+* [[Daemon Status|Oneliners#daemon-status]]
+* [[Disk Capacity|Oneliners#disk-capacity]]
+* [[External IP|Oneliners#external-ip]]
+* [[Focused Window|Oneliners#focused-window]]
+* [[Load Averages|Oneliners#load-averages]]
+* [[Reddit Karma|Oneliners#reddit-karma]]
+* [[TekSavvy Bandwidth|Oneliners#teksavvy-bandwidth]]
 
 ---
 
@@ -19,7 +19,7 @@ Time to start system last boot.
 systemd-analyze | awk '{print $NF}
 ```
 
-Display the amount of time the system took to boot from systemd.
+Display the amount of time the system took to boot according to systemd.
 
 ## Daemon Status
 
@@ -30,12 +30,12 @@ Check if a daemon is running.
 ```
 
 This blocklet will display if the specified process is running. This can test 
-for any process, not just daemons but the most likely use of this is to test if 
-desired servers are still working. Just replace `PROCESS_NAME` with the 
-basename of the program running to see if it's up or down. Some examples are 
-`sshd`, `postfix`, and `mpd`. To display nothing when the service is down 
-instead, remove ` || echo 'Down'` from the end of the command. Of course the up 
-and down text may replace `Running` and `Down` respectively.
+for any process, not just daemons. However, the most likely use of this is to 
+test if desired servers are still working. Just replace `PROCESS_NAME` with the 
+basename of the program running to see if its up or down. Some examples are 
+`sshd` and `mpd`. To display nothing when the service is down instead, remove ` 
+|| echo 'Down'` from the end of the command. Of course your desired up and down 
+text may replace `Running` and `Down` respectively.
 
 ## Disk Capacity
 
@@ -56,11 +56,11 @@ instance variable, the blocklet uses your home folder.
 Publicly Reachable IP Address.
 
 ```bash
-curl ifconfig.me
+curl 'ifconfig.me'
 ```
 
-ifconfig.me is a website that returns just your public IP address in plain text 
-when queried by `curl`.
+http://ifconfig.me/ is a website that returns just your public IP address in 
+plain text when queried by `curl`.
 
 ## Focused Window
 
