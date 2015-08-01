@@ -1,21 +1,20 @@
 # [Script Name](https://github.com/vivien/i3blocks-contrib/blob/master/script_name/script_name.ext)
 *Maintainers is for current maintainers, not authors. If you do not want to be 
 contacted about supporting this script and Wiki entry, you are not a 
-maintainer, regardless of your contribution history. Maintainers is alphabetic.  
+maintainer, regardless of your contribution history. Maintainers is alphabetic. 
 If nobody is maintaining the script, use `Maintainers: orphaned`. If you as a 
 user are reading this, DO NOT contact maintainers directly. Open an issue or 
 pull request and @mention the maintainers in your post (Github will alert 
 them). There are likely others in the community that can and will help with 
 your problem (do not worry if there are no maintainers). Also, your problem may 
 be of interest to others both now and in future. If you find orphaned scripts, 
-feel free to become a maintainer if you feel familiar enough with the code.  
-Delete this italic text when posting.*
+feel free to become a maintainer if you feel familiar enough with the code. 
+Delete this italic text when posting.*  
 Maintainers: @jpleau, @Nycroth, @Zopieux
 
 *Screenshot(s) (Cropped) One per line, minimum of one. Delete this italic text 
-when posting.*
+when posting.*  
 [![Screenshot](https://i.imgur.com/Ytxua6Z.png)](https://i.imgur.com/Ytxua6Z.png)
-
 [![Screenshot](https://i.imgur.com/tWYjhOl.png)](https://i.imgur.com/tWYjhOl.png)
 
 1 paragraph follows with information on the script and it's design goals. Why 
@@ -100,7 +99,7 @@ italic text when posting.*
 Maintainers: orphaned
 Last Update: 2015-06-19
 
-*Screenshot(s) (Cropped) One per line, if any. Delete this italic text when 
+*Screenshot(s) (Cropped) if any. Delete this italic text when 
 posting.*
 
 ```diff
