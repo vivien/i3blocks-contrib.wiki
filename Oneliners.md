@@ -91,14 +91,17 @@ Including `$1` displays the 1 minute load average, `$2` the five minute, and
 User's link and comment karma.
 
 ```bash
-curl -s http://www.reddit.com/user/USER_NAME/about.json | jq '.data.link_karma'
-curl -s http://www.reddit.com/user/USER_NAME/about.json | jq '.data.comment_karma'
+curl -s http://www.reddit.com/user/${BLOCK_INSTANCE:-$USER}/about.json | jq '.data.link_karma'
+curl -s http://www.reddit.com/user/${BLOCK_INSTANCE:-$USER}/about.json | jq '.data.comment_karma'
 ```
 
-Keep up to date with any account's current link and comment karma. Replace 
-`USER_NAME` with the username you wish to track. This version depends on `jq` 
-to parse out JSON information. You could just as easily use Perl, Python, 
-Jshon, jsawk, underscore, awk, sed or even coreutils. It's personal preference.
+Keep up to date with any account's current link and comment karma. This script 
+uses the instance variable to select your username. If no instance variable is 
+defined, it will try your system login username. For example 
+`instance=my_username` will return the values for the user "my_username".  This 
+version depends on `jq` to parse out JSON information.  You could just as 
+easily use Perl, Python, Jshon, jsawk, underscore, awk, sed or even coreutils. 
+It's personal preference.
 
 ## TekSavvy Bandwidth
 
@@ -109,7 +112,7 @@ echo "$(curl -sLH 'TekSavvy-APIKey: ###_YOUR_API_KEY_###' 'https://api.teksavvy.
 ```
 
 If you did not know, TekSavvy has a customer API available with a portal 
-account. Register for your portal account at https://myaccount.teksavvy.com/.  
+account. Register for your portal account at https://myaccount.teksavvy.com/. 
 Once you have one, create an API key `My Account > API Key Management`. The 
 above code will display your current month's bandwidth used and how much you 
 used yesterday.
