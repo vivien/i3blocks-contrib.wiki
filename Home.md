@@ -15,12 +15,10 @@ contrib | core
 ------- | ----
 master  | master
 
-To start, please review the project [[FAQ]]. Then make your way to the 
-[[Installation]] page for an overview on how to install the blocklets you 
-desire for you i3blocks status bar.
+To start, please review the project [[FAQ]]. Next, read the [[Installation]] 
+page for an overview on installing the blocklets you desire.
 
 This is an ongoing effort by the i3blocks community. If you have created new 
 and exciting blocklets for i3blocks (no matter how trivial they seem) we 
 encourage you to review [[Contributing]] to see how you can share your work 
-with the community.  With your support, i3blocks can continue reach its full 
-potential.
+with the community.  With your support, i3blocks can reach its full potential.

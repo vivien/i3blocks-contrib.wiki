@@ -1,0 +1,114 @@
+# Table of Contents
+
+* [[Boot Time]]
+* [[Daemon Status]]
+* [[Disk Capacity]]
+* [[External IP]]
+* [[Focused Window]]
+* [[Load Averages]]
+* [[Reddit Karma]
+* [[TekSavvy Bandwidth]]
+
+---
+
+## Boot Time
+
+Time to start system last boot.
+
+```bash
+systemd-analyze | awk '{print $NF}
+```
+
+Display the amount of time the system took to boot from systemd.
+
+## Daemon Status
+
+Check if a daemon is running.
+
+```bash
+[[ $(pidof 'PROCESS_NAME' &> /dev/null) ]] && echo 'Running' || echo 'Down'
+```
+
+This blocklet will display if the specified process is running. This can test 
+for any process, not just daemons but the most likely use of this is to test if 
+desired servers are still working. Just replace `PROCESS_NAME` with the 
+basename of the program running to see if it's up or down. Some examples are 
+`sshd`, `postfix`, and `mpd`. To display nothing when the service is down 
+instead, remove ` || echo 'Down'` from the end of the command. Of course the up 
+and down text may replace `Running` and `Down` respectively.
+
+## Disk Capacity
+
+Remaining partition capacity.
+
+```bash
+df -h -P -l "${BLOCK_INSTANCE:-$HOME}" | awk '/\// { print $4 }'
+```
+
+The instance variable is used to select the path used for calculating the 
+remaining space. For example `instance=/boot` calculates the remaining space in 
+the partition where `/boot` resides. If `/boot` was in the `/` partition, this 
+blocklet would report the remaining space in the root partition. Without an 
+instance variable, the blocklet uses your home folder.
+
+## External IP
+
+Publicly Reachable IP Address.
+
+```bash
+curl ifconfig.me
+```
+
+ifconfig.me is a website that returns just your public IP address in plain text 
+when queried by `curl`.
+
+## Focused Window
+
+Name of the currently focused window.
+
+```bash
+xdotool getactivewindow getwindowname 2>/dev/null || echo "None"
+```
+
+Use `xdotool` to report the current window title. This blocklet will display 
+"None" when no window is currently focused. To display nothing when no window 
+has focus, remove `|| echo "None"` from the end of the script.
+
+## Load Averages
+
+System load average(s).
+
+```bash
+awk '{print $1,$2,$3}' /proc/loadavg
+```
+
+Display the one, five, and/or fifteen minute load average of the system.  
+Including `$1` displays the 1 minute load average, `$2` the five minute, and 
+`$3` the fifteen.
+
+## Reddit Karma
+
+User's link and comment karma.
+
+```bash
+curl -s http://www.reddit.com/user/USER_NAME/about.json | jq '.data.link_karma'
+curl -s http://www.reddit.com/user/USER_NAME/about.json | jq '.data.comment_karma'
+```
+
+Keep up to date with any account's current link and comment karma. Replace 
+`USER_NAME` with the username you wish to track. This version depends on `jq` 
+to parse out JSON information. You could just as easily use Perl, Python, 
+Jshon, jsawk, underscore, awk, sed or even coreutils. It's personal preference.
+
+## TekSavvy Bandwidth
+
+Canadian ISP TekSavvy bandwidth usage.
+
+```bash
+$(curl -sLH 'TekSavvy-APIKey: ###_YOUR_API_KEY_###' 'https://api.teksavvy.com/web/Usage/UsageSummaryRecords' | jq '.value[-1:][].OnPeakDownload')/300GB (+$(curl -sLH 'TekSavvy-APIKey: ###_YOUR_API_KEY_###' 'https://api.teksavvy.com/web/Usage/UsageRecords?$skip=56' | jq '.value[-1:][].OnPeakDownload')GB)
+```
+
+If you did not know, TekSavvy has a customer API available with a portal 
+account. Register for your portal account at https://myaccount.teksavvy.com/.  
+Once you have one, create an API key `My Account > API Key Management`. The 
+above code will display your current month's bandwidth used.
