@@ -1,5 +1,5 @@
 **Main Info** :book:
-* **[[Home]] :house:
+* **[[Home]]** :house:
 * **[[FAQ]]** :warning: 
 * [[Installation]] :wrench: 
 
