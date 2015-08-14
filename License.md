@@ -1,7 +1,7 @@
-All blocklets are licenced individually. Consult the `LICENCE.md` contained 
-within each blocklet's directory for the licencing under which the contained 
-blocklet code is published. All blocklets without a `LICENCE.md` in their 
-directory, and all code within the parent of this repository are published 
+All blocklets are licenced individually. Consult the `LICENCE.md` contained
+within each blocklet's directory for the licencing under which the contained
+blocklet code is published. All blocklets without a `LICENCE.md` in their
+directory, and all code within the parent of this repository are published
 under the GNU General Public License.
 
 ```
