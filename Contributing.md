@@ -1,5 +1,5 @@
 *The project wiki is a community driven effort. Everyone is welcome to commit
-any change they see fit to it. However, please aquaint yourself with the [[Repo Stardards]]
+any change they see fit to it. However, please aquaint yourself with the [[Repo Standards]]
 first.*
 
 So you've written a blocklet for i3blocks and would like to share it with the
