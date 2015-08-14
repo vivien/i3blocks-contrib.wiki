@@ -48,13 +48,8 @@ table of contents links correctly and that there are no spelling, grammatical,
 or formatting errors. Once double checked, add a commit message and commit your
 changes to complete the job.
 
-Next, edit the sidebar. In here, add your script alphabetically under `*
-**[[Oneliners]]**` with the template, ` - [[Blocklet
-Name|Oneliners#blocklet-name]]`. Again, commit these changes.
-
 That's it. No need for pull requests or reviews. Your submission will be
-reviewed periodically by other wiki maintainers and perhaps even amended to add
-features.
+reviewed periodically by other wiki maintainers and added to the sidebar.
 
 # Full Blocklets
 
