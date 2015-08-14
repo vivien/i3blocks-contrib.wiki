@@ -20,7 +20,7 @@
 
 **Developers** :wrench:
 * **[[Contributing]]** :heart:
-* [[Coding Standard]] :scroll:
+* [[Repo Standards]] :scroll:
 * [[Pull Request Checklist]] :white_check_mark:
 * [[Blocklet Wiki Template]] :memo:
 * [[License]] :copyright:
