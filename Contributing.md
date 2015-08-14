@@ -1,6 +1,6 @@
 *The project wiki is a community driven effort. Everyone is welcome to commit
-any change they see fit to it. However, please aquaint yourself with the [[Repo
-Stardards]] first.*
+any change they see fit to it. However, please aquaint yourself with the [[Repo Stardards]]
+first.*
 
 So you've written a blocklet for i3blocks and would like to share it with the
 community, great! The following document will do its best to lay out the
@@ -83,14 +83,13 @@ documentation and know what the problem you're having is.
 
 The following breakdown goes into excruciating detail at times. If you feel
 confident in the typical fork-clone-branch-edit-commit-push-pullreq GitHub
-routine, feel free to only skim the contents below. Refer to both the [[Repo
-Standards]] and the [[Pull Request Checklist]] at all times no matter how well
+routine, feel free to only skim the contents below. Refer to both the [[Repo Standards]]
+and the [[Pull Request Checklist]] at all times no matter how well
 your read and follow instructions.
 
 The following assumes you have an active GitHub account, git configured with
 your name and email, and your SSH key(s) added to the site. If you do not,
-please acquaint yourself with the [GitHub
-documentation](https://help.github.com/).
+please acquaint yourself with the [GitHub documentation](https://help.github.com/).
 
 #### Step 1
 
