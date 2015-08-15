@@ -1,7 +1,7 @@
 **Main Info** :book:
 * **[[Home]]** :house:
 * **[[FAQ]]** :warning:
-* [[Installation]] :wrench:
+* [[Installation]] :floppy_disk:
 
 **Blocklets** :package:
 * **[[Oneliners]]**
