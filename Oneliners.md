@@ -16,7 +16,7 @@
 Time to start system last boot.
 
 ```bash
-systemd-analyze | awk '{print $NF}
+systemd-analyze | awk '{print $NF}'
 ```
 
 Display the amount of time the system took to boot according to systemd.
