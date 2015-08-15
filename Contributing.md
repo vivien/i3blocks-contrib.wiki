@@ -162,7 +162,7 @@ Finally, change the link at the top on the blocklet name from,
 
 #### Step 9
 
-To commit you changes, change into the i3blocks-contrib root directory, type
+To commit your changes, change into the i3blocks-contrib root directory, type
 `cd ..`.  Next add all the changed files to git with `git add
 $BLOCKLET_NAME/\*`; The \\\* is intentional, it lets git do the globbing
 instead of your shell.  Type `git status` to ensure all files are tracked and
@@ -183,9 +183,9 @@ have an error pushing this.
 #### Step 11
 
 Now, go check the [[Pull Request Checklist]]. Double check that you have done
-everything. If you have, go to the main contrib repo by clicking the link below
-your repo where it says "forked from vivien/i3blocks-contrib". Click the green
-pull request button and submit a friendly message describing your blocklet for
+everything. If you have, go to the main contrib repo. Click the green pull
+request button and submit a friendly message describing your blocklet for
 the team. We will do what we can to review your code and wiki entry soon and
 then agree to merge your branch into the repo. Again, thank you for sharing
-your blocklet with everyone in the i3blocks community.
+your blocklet with everyone in the i3blocks community. You blocklet may now go
+on to be used by hundreds of i3blocks users.
