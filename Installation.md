@@ -28,7 +28,7 @@ to `master.zip`.
 Next unzip the file and change into the directory of the blocklet you wish to
 install.
 
-Now, there are typically two approaches blocklets will have when it comes to
+Now, there are typically two approaches blocklets will take when it comes to
 being used. Regardless, always just double check the README.md for a section
 called Installation. If this section exists, note anything they tell you
 regarding special installation needs for the blocklet.
@@ -52,4 +52,4 @@ reference the blocklet's wiki entry for information on using them in your
 i3blocks config.
 
 **REMEMBER: Always follow instructions in the 'Installation' section of the
-README.md file.**
+README.md file if it exists.**
