@@ -1,3 +1,24 @@
+# Wiki Maintenance
+
+Hey, hi! You're willing to help us keep the project documentation it tip top shape? **AWESOME!!!** Too many people scoff at the idea of writing project documentation in software development. This is a seriously self defeating trend and we at i3blocks are extremely excited you're willing to lend us your keyboard so to speak.
+
+Why is documentation important? Documentation is how every developer codes. Few programmers have an entire programming language's feature-set and syntax memorized and then read the entire source repository of a project to begin helping. When I say few just read, "Nobody ever". Seriously, the last time you had to search for some documentation when coding was probably 5-10 minutes before you last stopped coding. We all do it and doing so makes us much more expedient coders. Having to derive every algorithm from first principals is ludicrous. When I need a path finding algorithm, I don't recall how to implement an A\* search, I Google it. This is why documenting every project into minute detail is extremely important. Its why most everyone enjoys Python and despises C++. Pyhton's documentation is though, uniform, centrally located, has numerous examples (read: copy and paste templates), and its search friendly. C++ is under-documented, documentation is scattered, riddled with insecure examples plus vague explanations, and ultimately a pain to quickly locate. There are many worse examples than C++ but Vimscript is something few people deal with.
+
+That out of the way, you may ask: how do I begin maintaining a project Wiki? First, know that few things you do will destroy the wiki. The wiki is built on git and all changes are commits. This means every change can be rolled back. However, anyone is free to make changes as large or small as they need without fear that their changes will be reverted. Unless the change is malicious, we welcome every change. Often, first wiki contributions are like first code contributions. They are small syntactical changes like fixing a grammatical or spelling mistake. Just because the number of changes is small, does not mean the impact is as small. Nothing puts people off faster than these tiny errors. Its plain annoying to read text with such errors as most people will spend at least a few seconds on each noting the error exists before proceeding to read on. It makes reading harder and slower as the brain must now both grok meaning while also correcting the mistakes on the fly. If you're reading and something doesn't read naturally, fix it, then change to preview mode to continue reading. If you spot more, make the changes within the same commit to cut down on `Fix spelling` commit messages.
+
+Ready to take the plunge and do more than proof read? Consider heading to the [[Oneliners]] and the various blocklet pages to give them an overhaul. Often compliance with the [[Repo Standards]] is not 100%. People make mistakes and correcting them is not scolding the authors but instead helping the project. Remember, when documentation is predictable and uniform it helps user locate and utilize information faster.
+
+Want to do more? Look through the open project issues to see if anyone is discussing major project changes such as [[Repo Standards]] or if the same question has been asked for the 3685th time. The [[FAQ]] is always lacking because people are always posting duplicate questions. Asking them to read every closed issue thoroughly is asking too much, but reading the [[FAQ]] is to be expected. If you don't want them to ask it again, answer it in the [[FAQ]] for everyone.
+
+# Blocklet Maintenance
+
+Got the itch to code and help out the project? Helping out blocklets with their code is always appreciated. The blocklets are community maintained but bloat is always an issue in software development. Its usually best to begin by opening an issue about the changes you would like to make to a blocklet before you make them if you intend to add functionality to it. This way the feature can be fully flushed out before it is implemented and be as complete as possible before being merged. Why make it as complete as possible? Well, often a change you have in mind is just a subset of some larger set of functionality desired by the community. It may also be conflicting functionality to a direction previously taken by the community. We hate to turn down contributions but rogue changes are sometimes not exactly what the community wants from a blocklet. As you would expect the community to heed your opinions, so should you heed opinions from everyone else.
+
+The process for making a change follows the standard GitHub routine: fork, clone, branch, edit, push, wiki edit, pull request. If you need help with any of this, feel free to [open
+an issue](https://github.com/vivien/i3blocks-contrib/issues/new) to get help.
+
+# Blocklet Contributions
+
 So you've written a blocklet for i3blocks and would like to share it with the
 community, great! The following document will do its best to lay out the
 process you should now take to add it to the repository.
@@ -16,7 +37,7 @@ article have done their best to ensure the methodology will yield a standards
 compliant submission, but mistakes are inevitable. If your submission dose not
 meet the [[Repo Standards]], your pull request will be held until corrected.
 
-# Oneliners
+## Oneliners
 
 Oneliners are the easiest blocklet to make and even easier to share.
 [[Oneliners]] are aggregated directly in the project wiki.
@@ -46,7 +67,7 @@ changes to complete the job.
 That's it. No need for pull requests or reviews. Your submission will be
 reviewed periodically by other wiki maintainers and added to the sidebar.
 
-# Scripts
+## Scripts
 
 The process for contributing a new script goes more or less as follows:
 
@@ -62,7 +83,7 @@ The process for contributing a new script goes more or less as follows:
 10. Push your fork clone branch to GitHub.
 11. Submit a pull request for a code/wiki review and merge.
 
-## Flow Breakdown
+### Flow Breakdown
 
 The first rule of i3blocks-contrib is that we talk about i3blocks-contrib. If
 you have any questions, comments, concerns, or other material to discuss [open
