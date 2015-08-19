@@ -39,6 +39,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 2. MUST NOT include maintainers.
 3. MUST change the name href from the blocklet's repo directory to the blocklet's wiki page.
 4. SHOULD NOT include any additional information.
+5. SHOULD NOT include an installation section.
 
 ### Blocklet's Wiki Entry
 
@@ -47,6 +48,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 3. MUST adhere to the most recent version of `Blocklet-Wiki-Template.md`.
 4. SHOULD use https://imgur.com to host all screenshots.
 5. MUST NOT manually wrap lines of any length.
+6. SHOULD NOT include an installation section.
 
 ### Pull Requests
 
