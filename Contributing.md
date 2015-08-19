@@ -14,7 +14,7 @@ Want to do more? Look through the open project issues to see if anyone is discus
 
 Got the itch to code and help out the project? Helping out blocklets with their code is always appreciated. The blocklets are community maintained but bloat is always an issue in software development. Its usually best to begin by opening an issue about the changes you would like to make to a blocklet before you make them if you intend to add functionality to it. This way the feature can be fully flushed out before it is implemented and be as complete as possible before being merged. Why make it as complete as possible? Well, often a change you have in mind is just a subset of some larger set of functionality desired by the community. It may also be conflicting functionality to a direction previously taken by the community. We hate to turn down contributions but rogue changes are sometimes not exactly what the community wants from a blocklet. As you would expect the community to heed your opinions, so should you heed opinions from everyone else.
 
-The process for making a change follows the standard GitHub routine: fork, clone, branch, edit, push, wiki edit, pull request. If you need help with any of this, feel free to [open an issue](https://github.com/vivien/i3blocks-contrib/issues/new) to get help.
+The process for making a change follows the standard GitHub routine: fork, clone, branch, edit, push, wiki edit, pull request. If you need help with any of this, feel free to [open an issue](https://github.com/vivien/i3blocks-contrib/issues/new) to get help. Also, check the [[Pull Request Checklist]] to double check you've addressed all the common mistakes.
 
 # Blocklet Contributions
 
