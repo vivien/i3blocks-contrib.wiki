@@ -7,8 +7,7 @@ blocklets. The first are scripts that essentially filter the output of some
 command into an output for i3blocks. These blocklets can be accomplished in a
 string under the `command=` option of the i3blocks config and are called
 [oneliners](#oneliners). The second is a blocklet with the need of logic (if,
-loops, variables, etc...). These blocklets are called [full
-blocklets](#full-blocklets).
+loops, variables, etc...). These blocklets are called [scripts](#scripts).
 
 Below, these two blocklet types have the methodology for submitting them
 outlined. However, it is your responsibility to ensure your work meets the
@@ -47,9 +46,9 @@ changes to complete the job.
 That's it. No need for pull requests or reviews. Your submission will be
 reviewed periodically by other wiki maintainers and added to the sidebar.
 
-# Full Blocklets
+# Scripts
 
-The process for contributing a new full blocklet goes more or less as follows:
+The process for contributing a new script goes more or less as follows:
 
 1. Fork the `i3blocks-contrib` repo on GitHub.
 2. Clone your forked repo to your local workstation.
