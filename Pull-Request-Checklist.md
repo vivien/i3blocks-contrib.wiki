@@ -41,6 +41,8 @@
   - [ ] Is the code clear and understandable without comments?
   - [ ] Does your blocklet comply with the [[Repo Standards]]?
 - [ ] Add blocklet code to the directory
+- [ ] Add `Makefile` if code requires building
+- [ ] Add `LICENCE.md` to the directory if not GPLv3 licenced
 - [ ] Read [[Installation]] page
 - [ ] Copy contents of [[Blocklet Wiki Template]]
 - [ ] Create new wiki page named `$BLOCKLET_NAME`
