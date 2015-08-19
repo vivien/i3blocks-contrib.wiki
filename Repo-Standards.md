@@ -25,8 +25,8 @@ interpreted as described in [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt).
 
 ### Blocklet's Directory
 
-1. SHOULD be named the same as the core executable.
-2. MUST be self contained and hold all the blocklet's related files and resources.
+1. MUST be named the same as the core executable.
+2. MUST hold all the blocklet's related files and resources.
 3. MUST contain a `README.md`.
 4. MAY include a `LICENSE.md` file that separately licences the blocklet from the main repo.
 5. MAY include a `.gitignore` file.
@@ -37,7 +37,7 @@ interpreted as described in [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt).
 
 ### Blocklet's README.md
 
-1. MUST mirror the blocklet's wiki page name, screenshot(s), description, dependencies, optional dependencies, and installation sections.
+1. MUST mirror the blocklet's wiki sections: name, screenshot(s), description, dependencies, optional dependencies, and installation.
 2. MUST NOT include maintainers.
 3. MUST change the name href from the blocklet's repo directory to the blocklet's wiki page.
 4. SHOULD NOT include any additional information.
@@ -48,15 +48,13 @@ interpreted as described in [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt).
 2. MUST be accurate and up to date prior to any pull request.
 3. MUST adhere to the most recent version of `Blocklet-Wiki-Template.md`.
 4. SHOULD use https://imgur.com to host all screenshots.
-5. MUST have a link in the sidebar under blocklets.
-6. The wiki sidebar's blocklet list MUST be in alphabetic order excluding oneliners.
 
 ### Pull Requests
 
 1. SHALL contribute changes to only one blocklet.
 2. MUST be merged as a single squashed commit.
 3. Commit messages MUST begin with the name of the blocklet.
-4. Commit messages SHOULD be written in imperative form. E.g. `myscript: add option to configure colors`, instead of `myscript: added option to configure colors`.
+4. Commit messages SHOULD be written in imperative form. i.e. what the commit will do, not what you did. e.g. `myscript: add option to configure colors`, instead of `myscript: added option to configure colors`.
 5. Commit messages first line SHOULD be 72 characters or less.
 6. Commit messages SHOULD use \* bulleted lists below the first to outline each change made in the commit.
 6. A contributor with write access SHALL NOT merge or push any changes they have made into the contrib repo.
