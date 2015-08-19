@@ -24,7 +24,7 @@ Maintainers: @jpleau, @Nycroth, @Zopieux
 
 ### Installation
 
-This section is optional and notes anything special required to install and use the script. You likely won't need this and may thus delete this section. Refer to the [[Installation]] page in the wiki to see how your script can be structured to disregard this section.
+This section is allowed and notes anything special required to install and use the script. You SHOULD NOT need this section and may thus delete it. Refer to the [[Installation]] page in the wiki to see how your script can be structured to disregard this section. Again, use of this section is highly discouraged.
 
 ### Usage
 
