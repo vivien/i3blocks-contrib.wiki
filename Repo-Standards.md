@@ -1,6 +1,4 @@
-The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD",
-"SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be
-interpreted as described in [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt).
+The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt).
 
 ### Oneliners
 
@@ -48,6 +46,7 @@ interpreted as described in [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt).
 2. MUST be accurate and up to date prior to any pull request.
 3. MUST adhere to the most recent version of `Blocklet-Wiki-Template.md`.
 4. SHOULD use https://imgur.com to host all screenshots.
+5. MUST NOT manually wrap lines of any length.
 
 ### Pull Requests
 
