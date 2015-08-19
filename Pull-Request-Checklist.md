@@ -40,8 +40,8 @@
   - [ ] Does your code follow the language's best practices?
   - [ ] Is the code clear and understandable without comments?
   - [ ] Does your blocklet comply with the [[Repo Standards]]?
-- [ ] Add `LICENSE.md` to the directory if not GPLv3 licensed
 - [ ] Add blocklet code to the directory
+- [ ] Add `LICENSE.md` to the directory if not GPLv3 licensed
 - [ ] Read [[Installation]] page
 - [ ] Add `Makefile` if code requires building
 - [ ] Copy contents of [[Blocklet Wiki Template]]
