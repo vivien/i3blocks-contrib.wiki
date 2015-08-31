@@ -17,6 +17,7 @@
 * [[Keyboard Indicator|keyindicator]]
 * [[Media Player|mediaplayer]]
 * [[OpenVPN|openvpn]]
+* [[USB Storage|usb]]
 
 **Developers** :wrench:
 * **[[Contributing]]** :heart:
