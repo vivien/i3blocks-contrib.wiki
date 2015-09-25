@@ -13,11 +13,6 @@
  - [[Load Averages|Oneliners#load-averages]]
  - [[Reddit Karma|Oneliners#reddit-karma]]
  - [[TekSavvy Bandwidth|Oneliners#teksavvy-bandwidth]]
-* [[CPU Temperature|temperature]]
-* [[Keyboard Indicator|keyindicator]]
-* [[Media Player|mediaplayer]]
-* [[OpenVPN|openvpn]]
-* [[USB Storage|usb]]
 
 **Developers** :wrench:
 * **[[Contributing]]** :heart:
