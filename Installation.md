@@ -2,10 +2,10 @@ Installing blocklets is usually very straight forward. Most blocklets, including
 
 The core blocklets are installed in `/usr/libexec/i3blocks/` by default. This places them beyond reach of your editorial prowess. Access to this folder is restricted to root for most actions beyond reading and executing scripts. For this reason, many would encourage you to copy this folder's contents to a location within your home folder. Notable examples include:
 
-* `/home/$USERNAME/bin/.`
-* `/home/$USERNAME/bin/i3blocks/.`
-* `/home/$USERNAME/.local/share/i3blocks/.`
-* `/home/$USERNAME/.config/i3blocks/blocklets/.`
+* `~/bin/.`
+* `~/bin/i3blocks/.`
+* `~/.local/share/i3blocks/.`
+* `~/.config/i3blocks/blocklets/.`
 
 Any folder is perfectly alright. This is entirely a matter of personal preference.
 
