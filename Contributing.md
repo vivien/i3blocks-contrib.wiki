@@ -56,7 +56,7 @@ To create a branch, type `git checkout -b $BLOCKLET_NAME master`, replacing `$BL
 
 #### STEP 4
 
-When adding your blocklet, we will begin with the template directory to speed up the work. Copy the directory, typing `cp example_blocklet $BLOCKLET_NAME`. Then, type `cd $BLOCKLET_NAME`.
+When adding your blocklet, we will begin with the template directory to speed up the work. Copy the directory, typing `cp -r example_blocklet $BLOCKLET_NAME`. Then, type `cd $BLOCKLET_NAME`.
 
 #### STEP 5
 
@@ -68,7 +68,7 @@ Now edit the included `README.md` file that was inside the directory. Try to fol
 
 #### Step 7
 
-To commit your changes, change into the i3blocks-contrib root directory, type `cd ..`. Next add all the changed files to git with `git add $BLOCKLET_NAME/\*`; The \\\* is intentional, it lets git do the globbing instead of your shell. Type `git status` to ensure all files are tracked and staged that should be.
+To commit your changes, change into the i3blocks-contrib root directory, type `cd ..`. Next add all the changed files to git with `git add $BLOCKLET_NAME/`. Type `git status` to ensure all files are tracked and staged that should be.
 
 *Double check everything is ready!*
 
