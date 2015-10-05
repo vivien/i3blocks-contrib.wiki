@@ -16,7 +16,5 @@
 
 **Developers** :wrench:
 * **[[Contributing]]** :heart:
-* [[Repo Standards]] :scroll:
-* [[Pull Request Checklist]] :white_check_mark:
-* [[Blocklet Wiki Template]] :memo:
+* [[Blocklet README Template]] :memo:
 * [[License]] :copyright:
