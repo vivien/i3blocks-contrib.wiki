@@ -16,5 +16,5 @@
 
 **Developers** :wrench:
 * **[[Contributing]]** :heart:
-* [[Blocklet README Template]] :memo:
+* [[README Template]] :memo:
 * [[License]] :copyright:
