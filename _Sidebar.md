@@ -8,6 +8,7 @@
  - [[Boot Time|Oneliners#boot-time]]
  - [[Daemon Status|Oneliners#daemon-status]]
  - [[Disk Capacity|Oneliners#disk-capacity]]
+ - [[Disk IO usage|Oneliners#disk-io]]
  - [[External IP|Oneliners#external-ip]]
  - [[Focused Window|Oneliners#focused-window]]
  - [[Load Averages|Oneliners#load-averages]]
