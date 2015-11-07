@@ -3,6 +3,7 @@
 * [[Boot Time|Oneliners#boot-time]]
 * [[Daemon Status|Oneliners#daemon-status]]
 * [[Disk Capacity|Oneliners#disk-capacity]]
+* [[Disk IO usage|Oneliners#disk-io]]
 * [[External IP|Oneliners#external-ip]]
 * [[Focused Window|Oneliners#focused-window]]
 * [[Load Averages|Oneliners#load-averages]]
@@ -40,6 +41,14 @@ df -h -P -l "${BLOCK_INSTANCE:-$HOME}" | awk '/\// { print $4 }'
 ```
 
 The instance variable is used to select the path used for calculating the remaining space. For example `instance=/boot` calculates the remaining space in the partition where `/boot` resides. If `/boot` was in the `/` partition, this blocklet would report the remaining space in the root partition. Without an instance variable, the blocklet uses your home folder.
+
+## Disk IO
+
+```bash
+iostat -dmz 5 | awk 'BEGIN{rx=wx=0}{if($0 == ""){printf"%.1f %.1f\n",rx,wx;fflush(stdout)}else if($0~/^Device:/){rx=wx=0}else{rx+=$3;wx+=$4}}'
+```
+
+Use with `interval=persist` and a label of your choice to show MB/s read and written in the past 5 seconds.
 
 ## External IP
 
