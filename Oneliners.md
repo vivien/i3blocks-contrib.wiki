@@ -2,6 +2,7 @@
 
 * [[Boot Time|Oneliners#boot-time]]
 * [[Daemon Status|Oneliners#daemon-status]]
+* [[Path Exists|Oneliners#path-exists]]
 * [[Disk Capacity|Oneliners#disk-capacity]]
 * [[Disk IO usage|Oneliners#disk-io]]
 * [[External IP|Oneliners#external-ip]]
@@ -31,6 +32,16 @@ Check if a daemon is running.
 ```
 
 This blocklet will display if the specified process is running. This can test for any process, not just daemons. However, the most likely use of this is to test if desired servers are still working. Just set the instance variable to the basename of the program running to see if its up or down. Some examples are `sshd` and `mpd`. To display nothing when the service is down instead, remove ` || echo 'Down'` from the end of the command. Of course your desired up and down text may replace `Running` and `Down` respectively.
+
+## Path Exists
+
+Check if a path exists, can be used to replace path_exists commands if you are migrating from i3status
+
+```
+[ -e ${BLOCK_INSTANCE} ] && (echo yes; echo yes; echo #00FF00) || (echo no; echo no; echo #FF0000)
+```
+
+Feel free to change "yes", "no" and the colors to your liking.
 
 ## Disk Capacity
 
