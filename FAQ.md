@@ -22,6 +22,51 @@ The blocklets in the main i3blocks repository are considered core blocklets that
 
 Create an issue on the [issues page](https://github.com/vivien/i3blocks-contrib/issues). Make sure to  include as much information as possible. If a blocklet is showing no output or wrong output, also make sure to try running it from the command line and to post any interesting results.
 
+### Blocklets refer to `$SCRIPT_DIR`, what does that mean? How can I use it?
+
+`$SCRIPT_DIR` is a generic stand-in for the location of the current script.
+For example, if a blocklet recommends the config                                
+                                                                                   
+```                                                                                
+[example]                                                                          
+command=$SCRIPT_DIR/example.ext                                                    
+interval=5                                                                         
+```                                                                                
+                                                                                   
+and you cloned i3blocks-contrib into ~/i3blocks-contrib you might put                                                                   
+                                                                                   
+```                                                                                
+[example]                                                                          
+command=~/i3blocks-contrib/example/example.ext                                            
+interval=5                                                                         
+```                                                                                
+                                                                                   
+Alternatively, you can pass `$SCRIPT_DIR` as an environmental variable to i3blocks from your i3 config.         
+E.g. if you keep all the scripts you use in ~/blocklets, then in your i3 config you could put                                                                      
+                                                                                   
+```                                                                                
+bar {                                                                              
+        status_command SCRIPT_DIR=~/blocklets i3blocks                              
+}                                                                                  
+```                                                                                
+                                                                                   
+Then anywhere in your i3blocks config you can refer to `$SCRIPT_DIR`.              
+If you keep all the scripts in a flat hierarchy, then you could use                
+                                                                                   
+```                                                                                
+[example]                                                                          
+command=$SCRIPT_DIR/example.ext                                                    
+interval=5                                                                         
+```                                                                                
+                                                                                   
+Or if you leave each blocklet in its own directory you could use                   
+                                                                                   
+```                                                                                
+[example]                                                                          
+command=$SCRIPT_DIR/example/example.ext                                            
+interval=5
+```
+            
 ---
 
 #### Take a look at [i3blocks' FAQ](https://github.com/vivien/i3blocks/wiki/FAQ) for more often confusing details.
