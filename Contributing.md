@@ -27,10 +27,10 @@ The process for contributing a new script goes more or less as follows:
 3. Create a new branch for the blocklet.
 4. Copy the `i3blocks-contib/example_blocket` directory found in the repo and rename it.
 5. Add your blocklet to the directory.
-6. Edit the `README.md` file and add a LICENSE.md if desired.
+6. Edit the `README.md` file and add a `LICENSE.md` if desired.
 7. Commit your changes to your fork clone branch.
 8. Push your fork clone branch to GitHub.
-9. Submit a pull request for a code/wiki review and merge.
+9. Submit a pull request for a code review and merge.
 
 ### Flow Breakdown
 
