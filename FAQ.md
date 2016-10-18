@@ -66,6 +66,10 @@ Or if you leave each blocklet in its own directory you could use
 command=$SCRIPT_DIR/example/example.ext                                            
 interval=5
 ```
+
+### My persistent blocklet works on the command line, but doesn't work in my bar
+
+Commands like grep and sed do tricky buffering that may produce different behavior when run from the command line versus when called from i3blocks. In many cases this is useful but for persistent blocks using grep or sed, not flushing stdout immediately means your bar doesn't update. To fix this issue, use `stdbuf -oL` to prevent this kind of output buffering. See the [bandwidth blocklet](https://github.com/vivien/i3blocks-contrib/blob/master/bandwidth/bandwidth) for an example in action.
             
 ---
 
