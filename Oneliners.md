@@ -57,7 +57,7 @@ The instance variable is used to select the path used for calculating the remain
 Publicly Reachable IP Address.
 
 ```bash
-curl 'ifconfig.me'
+curl 'ifconfig.me/ip'
 ```
 
 http://ifconfig.me/ is a website that returns just your public IP address in plain text when queried by `curl`.
