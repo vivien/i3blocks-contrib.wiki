@@ -46,7 +46,7 @@ The first step of any work on the repo is forking it to your account. Do so by c
 
 #### Step 2
 
-Next, you must clone the newly forked repo to your local workstation. To do this, open your terminal and change directory to the directory you wish to clone the repo into. Now, type `git clone git@github.com:$USERNAME/i3blocks-contrib.git`, replacing `$USERNAME` with your GitHub username. This will ask you to enter your SSH passphrase. Once authenticated, git will proceed to clone your forked repo. Finally change into the directory, type `cd i3blocks-config`.
+Next, you must clone the newly forked repo to your local workstation. To do this, open your terminal and change directory to the directory you wish to clone the repo into. Now, type `git clone git@github.com:$USERNAME/i3blocks-contrib.git`, replacing `$USERNAME` with your GitHub username. This will ask you to enter your SSH passphrase. Once authenticated, git will proceed to clone your forked repo. Finally change into the directory, type `cd i3blocks-contrib`.
 
 #### Step 3
 
