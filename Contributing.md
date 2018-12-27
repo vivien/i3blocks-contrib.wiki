@@ -25,7 +25,7 @@ The process for contributing a new script goes more or less as follows:
 1. Fork the `i3blocks-contrib` repo on GitHub.
 2. Clone your forked repo to your local workstation.
 3. Create a new branch for the blocklet.
-4. Copy the `i3blocks-contib/example_blocket` directory found in the repo and rename it.
+4. Copy the `i3blocks-contrib/example_blocklet` directory found in the repo and rename it.
 5. Add your blocklet to the directory.
 6. Edit the `README.md` file and add a `LICENSE.md` if desired.
 7. Commit your changes to your fork clone branch.
@@ -36,7 +36,7 @@ The process for contributing a new script goes more or less as follows:
 
 The first rule of i3blocks-contrib is that we talk about i3blocks-contrib. If you have any questions, comments, concerns, or other material to discuss [open an issue](https://github.com/vivien/i3blocks-contrib/issues/new). Many of the devs on the project are always happy to help regardless of your experience with the project. That said, everyone is better able to help when you have read the documentation and know what the problem you're having is.
 
-The following breakdown goes into excruciating detail at times. If you feel confident in the typical fork-clone-branch-edit-commit-push-pullreq GitHub routine, feel free to only skim the contents below. Refer to the [Repo Standards](https://github.com/vivien/i3blocks-contrib/blob/master/CONTRIBUTING.md) at all times no matter how well your read and follow instructions.
+The following breakdown goes into excruciating detail at times. If you feel confident in the typical fork-clone-branch-edit-commit-push-pullreq GitHub routine, feel free to only skim the contents below. Refer to the [Repo Standards](https://github.com/vivien/i3blocks-contrib/blob/master/CONTRIBUTING.md) at all times no matter how well you read and follow instructions.
 
 The following assumes you have an active GitHub account, git configured with your name and email, and your SSH key(s) added to the site. If you do not, please acquaint yourself with the [GitHub documentation](https://help.github.com/).
 
