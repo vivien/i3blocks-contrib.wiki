@@ -1,3 +1,5 @@
+## General
+
 ###  What is a blocklet?
 
 A blocklet is the configuration of a single block, part of the status line. This repository is dedicated to collecting the vast work of the i3blocks community in creating these blocklets.
@@ -13,10 +15,6 @@ Still okay! There are many different ways to write the same blocklet. Some peopl
 ### Can I request a blocklet that doesn't exist yet?
 
 Yes, create an issue on the [issues page](https://github.com/vivien/i3blocks-contrib/issues) with your request. Please include [Request] in the title of the issue. Contributors will discuss the request and if you are lucky the request may be implemented.
-
-### What is the difference between blocklets here and those in [i3blocks](https://github.com/vivien/i3blocks)?
-
-The blocklets in the main i3blocks repository are considered core blocklets that most users would want enabled by default, and that depend only on GNU standard utilities like bash and perl. The blocklets in this repository are allowed to have reasonable dependencies and are not required to be desirable for everyone. If you want to contribute a blocklet, you should most likely contributed it here, not to i3blocks.
 
 ### A blocklet doesn't work or I've found a bug, how can I best report it?
 
@@ -66,6 +64,12 @@ Or if you leave each blocklet in its own directory you could use
 command=$SCRIPT_DIR/example/example.ext                                            
 interval=5
 ```
+
+## Technical
+
+### A block I wrote freezes my bar (usually on clicking), but works from the command line
+
+Most likely you incorrectly spawned a long-running process. The bar does not update until your process and all its children have terminated. If you want to spawn a process "in the background", use `i3-msg exec -q yourscript`, which spawns and disowns the process.
 
 ### My persistent blocklet works on the command line, but doesn't work in my bar
 
